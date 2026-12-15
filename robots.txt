@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio.gappazappa.in/sitemap.xml
+Sitemap: https://prasanthp01.github.io/sitemap.xml

@@ -12,8 +12,8 @@ AI Engineer with 9+ years across enterprise IT, renewable energy and AI startups
 
 ## Links
 
-- Portfolio: https://portfolio.gappazappa.in/
-- CV (PDF): https://portfolio.gappazappa.in/cv/Prasanth-Pandiselvan-AI-Engineer-CV.pdf
+- Portfolio: https://prasanthp01.github.io/
+- CV (PDF): https://prasanthp01.github.io/cv/Prasanth-Pandiselvan-AI-Engineer-CV.pdf
 - Email: mailto:prasanth.pandiselvam@gmail.com
 - LinkedIn: https://www.linkedin.com/in/prasanth-pandiselvan
 - GitHub: https://github.com/prasanthp01
