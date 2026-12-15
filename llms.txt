@@ -2,7 +2,7 @@
 
 > AI Engineer | Agentic AI and AI Automation
 
-AI Engineer with 9+ years across enterprise IT, renewable energy and AI startups. Turns manual business processes into production LLM agents and automations for healthcare, energy and ecommerce teams. Maps the workflow with its users, uses an LLM only where rules fall short, and ships with evaluations, approvals, monitoring and audit trails. Open to Agentic AI Engineer, AI Engineer and AI Automation Engineer roles.
+AI Engineer with 9+ years across enterprise IT, renewable energy and AI startups. Turns manual business processes into production LLM agents and automations for healthcare, energy and ecommerce teams. Builds agent harnesses with typed tools, review gates, evals and tracing, uses an LLM only where rules fall short, and designs with EU AI Act controls in mind. Led a 50-engineer Tier 3 team at Enphase.
 
 - Target roles: Agentic AI Engineer, AI Engineer, AI Automation Engineer
 - Location: Berlin, Germany
