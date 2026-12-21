@@ -1,19 +1,18 @@
 # Prasanth Pandiselvan
 
-> AI Engineer | Agentic AI and AI Automation
+> Applied AI Engineer | Agentic AI & Workflow Automation
 
-AI Engineer with 9+ years across enterprise IT, renewable energy and AI startups. Turns manual business processes into production LLM agents and automations for healthcare, energy and ecommerce teams. Builds agent harnesses with typed tools, review gates, evals and tracing, uses an LLM only where rules fall short, and designs with EU AI Act controls in mind. Led a 50-engineer Tier 3 team at Enphase.
+I build Python APIs with FastAPI, coordinate agents with LangGraph and automate workflows with n8n. My 9+ years span enterprise IT, renewable energy and AI startups.
 
-- Target roles: Agentic AI Engineer, AI Engineer, AI Automation Engineer
-- Location: Berlin, Germany
+- Target roles: Applied AI Engineer, AI Engineer, AI Automation Engineer, Agentic AI Engineer
+- Target location: Berlin, Germany
 - Availability: Available immediately
-- Work authorisation: Valid German work permit
-- Work mode: Hybrid in Berlin or remote across Germany
+- Work authorisation: EU Blue Card (Germany)
+- Work mode: On-site or hybrid in Berlin, remote within Germany
 
 ## Links
 
 - Portfolio: https://prasanthp01.github.io/
-- CV (PDF): https://prasanthp01.github.io/cv/Prasanth-Pandiselvan-AI-Engineer-CV.pdf
-- Email: mailto:prasanth.pandiselvam@gmail.com
-- LinkedIn: https://www.linkedin.com/in/prasanth-pandiselvan
+- CV (PDF): https://prasanthp01.github.io/cv/Prasanth_Pandiselvan_Applied_AI_Engineer_CV.pdf
+- LinkedIn: https://www.linkedin.com/in/prasanth-pandiselvan/
 - GitHub: https://github.com/prasanthp01

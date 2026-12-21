@@ -1,5 +1,5 @@
-# prasanthp01.github.io
+# Prasanth Pandiselvan | Applied AI Engineer
 
-The portfolio of Prasanth Pandiselvan, AI Engineer: https://prasanthp01.github.io
+[Portfolio](https://prasanthp01.github.io/) · [GitHub profile](https://github.com/prasanthp01)
 
-This repository holds the built static site only.
+This repository contains the built static site for my work in agentic AI and workflow automation.
