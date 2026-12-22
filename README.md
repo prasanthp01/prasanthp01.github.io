@@ -1,5 +1,7 @@
-# Prasanth Pandiselvan | Senior Applied AI Engineer
+# Prasanth Pandiselvan
 
-[Portfolio](https://prasanthp01.github.io/) · [GitHub profile](https://github.com/prasanthp01)
+Senior Applied AI Engineer | Agentic Systems, LLM Evaluation & Python Backend
 
-This repository contains the built static site for my work in agentic AI, LLM infrastructure, evaluation and workflow automation, including RouteBench.
+[Portfolio](https://prasanthp01.github.io/) · [Selected projects](https://prasanthp01.github.io/#projects) · [CV](https://prasanthp01.github.io/cv/Prasanth_Pandiselvan_Senior_Applied_AI_Engineer.pdf)
+
+This repository contains the static portfolio. The routing demo uses simulated data. The [RouteBench case study](https://prasanthp01.github.io/#routebench) describes a single measured cold/warm pair and the planned benchmark-driven routing feature.

@@ -1,28 +1,29 @@
 # Prasanth Pandiselvan
 
-> Senior Applied AI Engineer | Agentic AI, LLM Infrastructure & Evaluation
+> Senior Applied AI Engineer | Agentic Systems, LLM Evaluation & Python Backend
 
-I build Python services and evaluation tools for AI agents. My 9+ years span enterprise IT, renewable energy and AI startups.
+Berlin, Germany. German EU Blue Card. Available immediately for on-site, hybrid and remote work. I have 9+ years of experience across enterprise IT, renewable energy and AI startups.
 
-- Target roles: Senior Applied AI Engineer, Senior AI Engineer, Applied AI Engineer, AI Engineer, AI Automation Engineer, Agentic AI Engineer
-- Target location: Berlin, Germany
-- Availability: Available immediately
-- Work authorisation: EU Blue Card (Germany)
-- Work mode: On-site or hybrid in Berlin, remote within Germany
+## RouteBench | Local-first coding agent and model routing
 
-## RouteBench | Local-First AI Coding, Inference Benchmarking & Intelligent Model Routing
+Independent project since December 2026. I built an isolated Qwen3.5-4B worker in BF16 with Apple MLX on an M4 Mac. I streamed tokens over asynchronous gRPC, checked generated code in a restricted Python evaluator and recorded results in SQLite without duplicates. I also tested provider failover with demo adapters and compared quality using paired tests and session-level bootstrap estimates.
 
-Personal project since December 2026. I built a local Qwen3.5 4B BF16 runtime on Apple MLX. A separate worker streams tokens over asynchronous gRPC. A restricted Python evaluator checks each solution, and SQLite stores results without duplicate writes.
+One coding task took 8.02 seconds cold and 1.79 seconds warm from request to verification. Both outputs passed the same six checks. This single pair does not establish typical latency. Repeatable benchmarks are in progress. Benchmark-driven model routing is planned. The homepage routing demo uses simulated data.
 
-On an Apple M4 with 24 GB of memory, one duplicate-detection task took 8.02 s cold and 1.79 s warm from request to verification. Both solutions passed all six checks. The 77.7% drop in latency describes one pair of runs on the same task.
+## Other selected projects
 
-In progress. I’m extending model reuse beyond a single batch and building repeatable coding benchmarks. I tested a standalone Singleflight helper to share model loads. Integration with the worker is pending.
-
-Planned. I plan to compare quantization options, add coding-agent repair loops and use measured quality, latency and cost to select models.
+- Trippy | Multi-agent travel planner. LangGraph, MCP, PostgreSQL checkpoints and LangSmith traces. 30 synthetic conversations across 45 turns.
+- PI-Lens | Multilingual product assistant. Deterministic matching across 890 products. All 104 decision cases passed and a source check blocked eight unsupported replies.
+- Gappa Zappa | Offline point of sale. One store recorded 254 orders in August and September 2026.
+- KnowledgeOps | Permission-aware document retrieval. In 30 synthetic cases, Recall@3 reached 100% on 22 answerable queries. All nine abstention checks passed.
 
 ## Links
 
-- Portfolio: https://prasanthp01.github.io/
-- CV (PDF): https://prasanthp01.github.io/cv/Prasanth_Pandiselvan_Senior_Applied_AI_Engineer_CV.pdf
-- LinkedIn: https://www.linkedin.com/in/prasanth-pandiselvan/
-- GitHub: https://github.com/prasanthp01
+- [Portfolio](https://prasanthp01.github.io/)
+- [Projects](https://prasanthp01.github.io/#projects)
+- [RouteBench](https://prasanthp01.github.io/#routebench)
+- [Experience](https://prasanthp01.github.io/#experience)
+- [Skills](https://prasanthp01.github.io/#skills)
+- [CV (PDF)](https://prasanthp01.github.io/cv/Prasanth_Pandiselvan_Senior_Applied_AI_Engineer.pdf)
+- [LinkedIn](https://www.linkedin.com/in/prasanth-pandiselvan/)
+- [GitHub](https://github.com/prasanthp01)
