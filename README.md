@@ -1,6 +1,6 @@
 # Prasanth Pandiselvan
 
-Senior Applied AI Engineer | Agentic Systems, LLM Evaluation & Python Backend
+Senior Applied AI Engineer | Agentic Systems, LLM Evaluation & Inference Optimization
 
 [Portfolio](https://prasanthp01.github.io/) · [Selected projects](https://prasanthp01.github.io/#projects) · [CV](https://prasanthp01.github.io/cv/Prasanth_Pandiselvan_Senior_Applied_AI_Engineer.pdf)
 
