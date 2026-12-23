@@ -1,6 +1,6 @@
 # Prasanth Pandiselvan
 
-> Senior Applied AI Engineer | Agentic Systems, LLM Evaluation & Inference Optimization
+> Senior Applied AI Engineer | AI Architecture, Agentic Systems & LLM Evaluation
 
 Berlin, Germany. German EU Blue Card. Available immediately for on-site, hybrid and remote work. I have 9+ years of experience across enterprise IT, renewable energy and AI startups.
 
@@ -8,14 +8,18 @@ Berlin, Germany. German EU Blue Card. Available immediately for on-site, hybrid 
 
 Independent project since December 2026. I built an isolated Qwen3.5-4B worker in BF16 with Apple MLX on an M4 Mac. I streamed tokens over asynchronous gRPC, checked generated code in a restricted Python evaluator and recorded results in SQLite without duplicates. I also tested provider failover with demo adapters and compared quality using paired tests and session-level bootstrap estimates.
 
-One coding task took 8.02 seconds cold and 1.79 seconds warm from request to verification. Both outputs passed the same six checks. This single pair does not establish typical latency. Repeatable benchmarks are in progress. Benchmark-driven model routing is planned. The homepage routing demo uses simulated data.
+On one duplicate-detection task, median request-to-verification time was 6.34 seconds cold and 1.74 seconds warm. All 5 cold and 20 warm runs passed. These medians describe one task on this machine. Repeatable benchmarks are in progress. Benchmark-driven model routing is planned. The homepage routing demo uses simulated data.
 
 ## Other selected projects
 
 - Trippy | Multi-agent travel planner. LangGraph, MCP, PostgreSQL checkpoints and LangSmith traces. 30 synthetic conversations across 45 turns.
 - PI-Lens | Multilingual product assistant. Deterministic matching across 890 products. All 104 decision cases passed and a source check blocked eight unsupported replies.
-- Gappa Zappa | Offline point of sale. One store recorded 254 orders in August and September 2026.
+- Gappa Zappa | Offline point of sale. One store recorded 254 orders in August and September 2026. After tracing a database outage to 178 test databases left on disk, I added automatic cleanup and pre-deployment disk space checks.
 - KnowledgeOps | Permission-aware document retrieval. In 30 synthetic cases, Recall@3 reached 100% on 22 answerable queries. All nine abstention checks passed.
+
+## Architecture and delivery
+
+At maxQ I owned architecture, technology selection and deployment for four products. I designed maxQ One with tenant isolation, role-based access, audit logs and model fallback.
 
 ## Links
 
